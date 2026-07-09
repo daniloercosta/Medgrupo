@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medgrupo.Contacts.Api", "Medgrupo.Contacts.Api\Medgrupo.Contacts.Api.csproj", "{1AE5543B-D677-4C55-8752-772938C23658}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medgrupo.Contacts.Domain", "Medgrupo.Contacts.Domain\Medgrupo.Contacts.Domain.csproj", "{F7D9F57E-4B7D-47CC-BC3A-3D72633D416E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medgrupo.Contacts.Application", "Medgrupo.Contacts.Application\Medgrupo.Contacts.Application.csproj", "{8CD0522E-8D58-4212-86CB-DE7E20467950}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medgrupo.Contacts.Infrastructure", "Medgrupo.Contacts.Infrastructure\Medgrupo.Contacts.Infrastructure.csproj", "{0B902FDB-D2BD-4282-AFE9-B4C8E40BFEAA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medgrupo.Contacts.Tests", "Medgrupo.Contacts.Tests\Medgrupo.Contacts.Tests.csproj", "{9B3E4530-B184-496F-AC87-83D96C5D81C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1AE5543B-D677-4C55-8752-772938C23658}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AE5543B-D677-4C55-8752-772938C23658}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AE5543B-D677-4C55-8752-772938C23658}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AE5543B-D677-4C55-8752-772938C23658}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7D9F57E-4B7D-47CC-BC3A-3D72633D416E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7D9F57E-4B7D-47CC-BC3A-3D72633D416E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7D9F57E-4B7D-47CC-BC3A-3D72633D416E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7D9F57E-4B7D-47CC-BC3A-3D72633D416E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CD0522E-8D58-4212-86CB-DE7E20467950}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CD0522E-8D58-4212-86CB-DE7E20467950}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CD0522E-8D58-4212-86CB-DE7E20467950}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CD0522E-8D58-4212-86CB-DE7E20467950}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B902FDB-D2BD-4282-AFE9-B4C8E40BFEAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B902FDB-D2BD-4282-AFE9-B4C8E40BFEAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B902FDB-D2BD-4282-AFE9-B4C8E40BFEAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B902FDB-D2BD-4282-AFE9-B4C8E40BFEAA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B3E4530-B184-496F-AC87-83D96C5D81C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B3E4530-B184-496F-AC87-83D96C5D81C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B3E4530-B184-496F-AC87-83D96C5D81C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B3E4530-B184-496F-AC87-83D96C5D81C8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FAE16057-7228-41F7-9B31-81FAD8B885B8}
+	EndGlobalSection
+EndGlobal
